@@ -1,0 +1,1737 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Ubokobong Digits helps businesses transform digitally through modern websites, cloud migration, ETL migration, scalable data solutions and online growth strategies.">
+
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://ubokobong.com/">
+
+  <meta property="og:title" content="Ubokobong Digits | Transform Your Business Digitally">
+  <meta property="og:description" content="Modern digital solutions to transform and grow your business.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ubokobong.com/">
+  <meta property="og:image" content="https://ubokobong.com/Office_logo.jpeg">
+
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title>Ubokobong Digits | Transform Your Business Digitally</title>
+
+  <!-- Google Fonts -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tangerine:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --primary: #5b4cf0;
+      --primary-dark: #4638d2;
+      --dark: #15152b;
+      --muted: #6f7185;
+      --line: #e8e8ef;
+      --soft: #f7f7fc;
+      --success: #087443;
+      --danger: #b42318;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", Arial, sans-serif;
+      color: #202033;
+      background: #ffffff;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* =========================
+       TOP BAR
+    ========================== */
+
+    .topbar {
+      background: var(--dark);
+      color: #ffffff;
+      padding: 9px 0;
+      font-size: 12px;
+    }
+
+    .topbar a {
+      color: #c9c4ff;
+      font-weight: 700;
+    }
+
+    /* =========================
+       NAVIGATION
+    ========================== */
+
+    .navbar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .navbar-brand {
+      color: var(--dark);
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .navbar-brand:hover {
+      color: var(--dark);
+    }
+
+    .brand-mark {
+      display: inline-grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      margin-right: 8px;
+      border-radius: 11px;
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--primary), #7b70ff);
+    }
+
+    .nav-link {
+      color: #5d5e70 !important;
+      font-size: 13px;
+      font-weight: 700;
+      margin: 0 7px;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--primary) !important;
+    }
+
+    /* =========================
+       BUTTONS
+    ========================== */
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      border-color: var(--primary-dark);
+    }
+
+    /* =========================
+       HERO
+    ========================== */
+
+    .hero {
+      padding: 95px 0;
+      background:
+        radial-gradient(
+          circle at 80% 20%,
+          rgba(91, 76, 240, 0.13),
+          transparent 34%
+        ),
+        linear-gradient(135deg, #fbfaff, #f2f1ff);
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--primary);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .eyebrow span {
+      width: 25px;
+      height: 2px;
+      background: var(--primary);
+    }
+
+    .tagline {
+      font-family: "Tangerine", cursive;
+      color: #5146c9;
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      max-width: 720px;
+      font-size: clamp(42px, 6vw, 72px);
+      line-height: 1.02;
+      letter-spacing: -0.055em;
+      font-weight: 800;
+      margin: 0 0 24px;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+    }
+
+    .hero-text {
+      max-width: 610px;
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    .hero-actions {
+      margin-top: 30px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* =========================
+       HERO PANEL
+    ========================== */
+
+    .hero-panel {
+      background: #ffffff;
+      border: 1px solid #dfddec;
+      border-radius: 25px;
+      padding: 24px;
+      box-shadow: 0 30px 70px rgba(34, 29, 100, 0.14);
+    }
+
+    .hero-panel::before {
+      content: "";
+      display: block;
+      height: 9px;
+      width: 9px;
+      border-radius: 50%;
+      background: #ddd;
+      box-shadow:
+        16px 0 #ddd,
+        32px 0 #ddd;
+      margin-bottom: 25px;
+    }
+
+    .panel-screen {
+      min-height: 310px;
+      border-radius: 17px;
+      background: linear-gradient(135deg, #17172e, #34326a);
+      padding: 28px;
+      color: #ffffff;
+    }
+
+    .panel-screen h3 {
+      font-size: 27px;
+      font-weight: 800;
+      max-width: 280px;
+      margin-bottom: 28px;
+    }
+
+    .panel-stat {
+      display: inline-block;
+      padding: 12px 15px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px;
+      margin: 5px;
+    }
+
+    /* =========================
+       STATS
+    ========================== */
+
+    .stats {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .stat strong,
+    .stat span {
+      display: block;
+    }
+
+    .stat strong {
+      font-size: 27px;
+      letter-spacing: -0.04em;
+    }
+
+    .stat span {
+      color: #858696;
+      font-size: 11px;
+      margin-top: 4px;
+    }
+
+    /* =========================
+       SECTIONS
+    ========================== */
+
+    .section {
+      padding: 90px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 45px;
+    }
+
+    .section-heading h2 {
+      font-size: 42px;
+      letter-spacing: -0.045em;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    .section-heading p {
+      max-width: 650px;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-top: 15px;
+    }
+
+    /* =========================
+       SERVICES
+    ========================== */
+
+    .service-card {
+      height: 100%;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #ffffff;
+      transition: 0.25s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(21,20,43,0.10);
+      border-color: #c9c4ff;
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      color: var(--primary);
+      background: #f0efff;
+      font-size: 24px;
+      margin-bottom: 22px;
+    }
+
+    .service-card h3 {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    /* =========================
+       PROCESS
+    ========================== */
+
+    .process {
+      background: var(--soft);
+    }
+
+    .step {
+      padding: 25px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      height: 100%;
+    }
+
+    .step-number {
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+    }
+
+    .step h3 {
+      font-size: 17px;
+      font-weight: 800;
+      margin: 12px 0;
+    }
+
+    .step p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* =========================
+       ABOUT
+    ========================== */
+
+    .about-box {
+      border-radius: 25px;
+      background: var(--dark);
+      color: #ffffff;
+      padding: 60px;
+    }
+
+    .about-box h2 {
+      font-size: 43px;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+    }
+
+    .about-box p {
+      color: #aaaabc;
+      line-height: 1.8;
+    }
+
+    /* =========================
+       CONTACT
+    ========================== */
+
+    .contact {
+      background: #faf9ff;
+    }
+
+    .contact-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px;
+      height: 100%;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .contact-item i {
+      color: var(--primary);
+      font-size: 21px;
+    }
+
+    .contact-item strong,
+    .contact-item span {
+      display: block;
+    }
+
+    .contact-item strong {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .contact-item span {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 3px;
+    }
+
+    #form-message {
+      display: none;
+      margin-top: 15px;
+      padding: 13px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    #form-message.success {
+      display: block;
+      background: #e9f8f0;
+      color: var(--success);
+    }
+
+    #form-message.error {
+      display: block;
+      background: #fff0f0;
+      color: var(--danger);
+    }
+
+    .form-control:focus {
+      border-color: #aaa3ff;
+      box-shadow: 0 0 0 0.2rem rgba(91,76,240,0.12);
+    }
+
+    /* =========================
+       FOOTER
+    ========================== */
+
+    footer {
+      background: var(--dark);
+      color: #ffffff;
+      padding: 55px 0 25px;
+    }
+
+    footer .navbar-brand {
+      color: #ffffff;
+    }
+
+    footer p {
+      color: #a3a3b5;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    footer h5 {
+      color: #8f8fa4;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    footer a {
+      color: #bbbaca;
+      font-size: 12px;
+      display: block;
+      margin: 10px 0;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #2b2b43;
+      color: #858599;
+      font-size: 11px;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 20px;
+      margin-top: 35px;
+    }
+
+    /* =========================
+       RESPONSIVE
+    ========================== */
+
+    @media (max-width: 991px) {
+
+      .hero {
+        padding: 65px 0;
+      }
+
+      .hero-panel {
+        margin-top: 20px;
+      }
+
+      .about-box {
+        padding: 40px;
+      }
+
+    }
+
+    @media (max-width: 575px) {
+
+      .section {
+        padding: 65px 0;
+      }
+
+      .section-heading h2,
+      .about-box h2 {
+        font-size: 34px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- =========================
+       TOP BAR
+  ========================== -->
+
+  <div class="topbar">
+    <div class="container text-center">
+      Digital transformation for growing businesses ·
+      <a href="#contact">
+        Start a conversation
+        <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- =========================
+       NAVIGATION
+  ========================== -->
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+
+```
+<div class="container py-2">
+
+  <a class="navbar-brand" href="#home">
+    <span class="brand-mark">U</span>
+    Ubokobong Digits
+  </a>
+
+  <button
+    class="navbar-toggler"
+    type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#mainNavigation"
+    aria-controls="mainNavigation"
+    aria-expanded="false"
+    aria-label="Toggle navigation">
+
+    <span class="navbar-toggler-icon"></span>
+
+  </button>
+
+  <div
+    class="collapse navbar-collapse"
+    id="mainNavigation">
+
+    <ul class="navbar-nav mx-auto">
+
+      <li class="nav-item">
+        <a class="nav-link active" href="#home">
+          Home
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#services">
+          Services
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#about">
+          About
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="#process">
+          How it works
+        </a>
+      </li>
+
+    </ul>
+
+    <a
+      class="btn btn-primary rounded-pill px-4"
+      href="#contact">
+
+      Contact us
+
+    </a>
+
+  </div>
+
+</div>
+```
+
+  </nav>
+
+  <!-- =========================
+       HERO
+  ========================== -->
+
+  <header id="home" class="hero">
+
+```
+<div class="container">
+
+  <div class="row align-items-center g-5">
+
+    <div class="col-lg-7">
+
+      <div class="eyebrow">
+        <span></span>
+        Digital transformation services
+      </div>
+
+      <div class="tagline">
+        A place for digital transformations
+      </div>
+
+      <h1>
+        Transform your business
+        <span>digitally.</span>
+      </h1>
+
+      <p class="hero-text">
+        We help businesses move from traditional systems to
+        modern digital solutions — from cloud migration and ETL
+        to scalable data platforms and online growth.
+      </p>
+
+      <div class="hero-actions">
+
+        <a
+          href="#services"
+          class="btn btn-primary rounded-pill px-4 py-3">
+
+          Explore our services
+          <i class="bi bi-arrow-right"></i>
+
+        </a>
+
+        <a
+          href="#contact"
+          class="btn btn-outline-dark rounded-pill px-4 py-3">
+
+          Contact us
+
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="col-lg-5">
+
+      <div class="hero-panel">
+
+        <div class="panel-screen">
+
+          <div
+            class="eyebrow"
+            style="color:#bdb7ff;">
+
+            <span
+              style="background:#bdb7ff;">
+            </span>
+
+            Ubokobong Digits
+
+          </div>
+
+          <h3>
+            Build. Migrate. Scale. Grow.
+          </h3>
+
+          <div class="panel-stat">
+            <strong>Cloud</strong>
+            <br>
+            <small>Migration</small>
+          </div>
+
+          <div class="panel-stat">
+            <strong>ETL</strong>
+            <br>
+            <small>Data solutions</small>
+          </div>
+
+          <div class="panel-stat">
+            <strong>Scale</strong>
+            <br>
+            <small>Modern platforms</small>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+```
+
+  </header>
+
+  <!-- =========================
+       STATS
+  ========================== -->
+
+  <section class="stats">
+
+```
+<div class="container">
+
+  <div class="row text-center g-4">
+
+    <div class="col-6 col-lg-3 stat">
+      <strong>Cloud</strong>
+      <span>Modern infrastructure</span>
+    </div>
+
+    <div class="col-6 col-lg-3 stat">
+      <strong>ETL</strong>
+      <span>Data migration</span>
+    </div>
+
+    <div class="col-6 col-lg-3 stat">
+      <strong>Data</strong>
+      <span>Scalable platforms</span>
+    </div>
+
+    <div class="col-6 col-lg-3 stat">
+      <strong>Growth</strong>
+      <span>Digital improvement</span>
+    </div>
+
+  </div>
+
+</div>
+```
+
+  </section>
+
+  <!-- =========================
+       SERVICES
+  ========================== -->
+
+  <section id="services" class="section">
+
+```
+<div class="container">
+
+  <div class="section-heading">
+
+    <div class="eyebrow">
+      <span></span>
+      What we do
+    </div>
+
+    <h2>
+      Digital solutions built
+      <br>
+      for business growth.
+    </h2>
+
+    <p>
+      From transforming existing infrastructure to creating
+      robust data environments, our services are designed to
+      help your business become more efficient, scalable and
+      digitally ready.
+    </p>
+
+  </div>
+
+
+  <div class="row g-4">
+
+    <div class="col-md-6 col-lg-3">
+
+      <div class="service-card">
+
+        <div class="service-icon">
+          <i class="bi bi-cloud-arrow-up"></i>
+        </div>
+
+        <h3>
+          Cloud Migration
+        </h3>
+
+        <p>
+          Transform on-premises and standalone systems
+          into modern cloud services.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-3">
+
+      <div class="service-card">
+
+        <div class="service-icon">
+          <i class="bi bi-database-check"></i>
+        </div>
+
+        <h3>
+          ETL Migration
+        </h3>
+
+        <p>
+          Move business data into reliable, scalable
+          cloud-based data solutions.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-3">
+
+      <div class="service-card">
+
+        <div class="service-icon">
+          <i class="bi bi-diagram-3"></i>
+        </div>
+
+        <h3>
+          Data Platforms
+        </h3>
+
+        <p>
+          Build robust and scalable environments that
+          support analytics and business growth.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-3">
+
+      <div class="service-card">
+
+        <div class="service-icon">
+          <i class="bi bi-graph-up-arrow"></i>
+        </div>
+
+        <h3>
+          Business Improvement
+        </h3>
+
+        <p>
+          Improve digital processes, efficiency and
+          your business's online presence.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+```
+
+  </section>
+
+  <!-- =========================
+       PROCESS
+  ========================== -->
+
+  <section id="process" class="section process">
+
+```
+<div class="container">
+
+  <div class="section-heading">
+
+    <div class="eyebrow">
+      <span></span>
+      Our approach
+    </div>
+
+    <h2>
+      From idea to transformation.
+    </h2>
+
+  </div>
+
+
+  <div class="row g-4">
+
+    <div class="col-md-6 col-lg-3">
+
+      <div class="step">
+
+        <div class="step-number">
+          01 · DISCOVER
+        </div>
+
+        <h3>
+          Understand your business
+        </h3>
+
+        <p>
+          We understand your current systems,
+          challenges and digital goals.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-3">
+
+      <div class="step">
+
+        <div class="step-number">
+          02 · PLAN
+        </div>
+
+        <h3>
+          Design the solution
+        </h3>
+
+        <p>
+          We create a practical technology and
+          migration approach around your needs.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-3">
+
+      <div class="step">
+
+        <div class="step-number">
+          03 · TRANSFORM
+        </div>
+
+        <h3>
+          Build and migrate
+        </h3>
+
+        <p>
+          We implement cloud, data and digital
+          solutions with minimal disruption.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-3">
+
+      <div class="step">
+
+        <div class="step-number">
+          04 · GROW
+        </div>
+
+        <h3>
+          Improve continuously
+        </h3>
+
+        <p>
+          We help create a foundation that can
+          evolve as your business grows.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+```
+
+  </section>
+
+  <!-- =========================
+       ABOUT
+  ========================== -->
+
+  <section id="about" class="section">
+
+```
+<div class="container">
+
+  <div class="about-box">
+
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-7">
+
+        <div
+          class="eyebrow"
+          style="color:#aaa3ff;">
+
+          <span
+            style="background:#aaa3ff;">
+          </span>
+
+          About Ubokobong Digits
+
+        </div>
+
+        <h2>
+          Helping businesses become digitally ready.
+        </h2>
+
+      </div>
+
+
+      <div class="col-lg-5">
+
+        <p>
+          We are focused on helping businesses move
+          from traditional and standalone systems
+          towards modern digital solutions.
+        </p>
+
+        <p>
+          Whether you need cloud migration, ETL
+          migration, scalable data infrastructure or
+          general business improvement, our goal is
+          to make technology work better for your business.
+        </p>
+
+        <a
+          href="#contact"
+          class="btn btn-light rounded-pill px-4">
+
+          Talk to us
+          <i class="bi bi-arrow-right"></i>
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+```
+
+  </section>
+
+  <!-- =========================
+       CONTACT
+  ========================== -->
+
+  <section id="contact" class="section contact">
+
+```
+<div class="container">
+
+  <div class="section-heading">
+
+    <div class="eyebrow">
+      <span></span>
+      Get in touch
+    </div>
+
+    <h2>
+      Let's transform your business.
+    </h2>
+
+    <p>
+      Have a project, migration or digital transformation
+      idea? Contact Ubokobong Digits.
+    </p>
+
+  </div>
+
+
+  <div class="row g-4">
+
+
+    <!-- CONTACT INFORMATION -->
+
+    <div class="col-lg-5">
+
+      <div class="contact-card">
+
+        <div class="contact-item">
+
+          <i class="bi bi-envelope"></i>
+
+          <div>
+
+            <strong>Email</strong>
+
+            <span>
+              <a href="mailto:admin@ubokobong.com">
+                admin@ubokobong.com
+              </a>
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <i class="bi bi-telephone"></i>
+
+          <div>
+
+            <strong>Phone</strong>
+
+            <span>
+              <a href="tel:+2348024130342">
+                +234 802 413 0342
+              </a>
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <i class="bi bi-geo-alt"></i>
+
+          <div>
+
+            <strong>Address</strong>
+
+            <span>
+              6 Ekpo Abasi Lane, Calabar
+              <br>
+              Cross River State, Nigeria
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- CONTACT FORM -->
+
+    <div class="col-lg-7">
+
+      <div class="contact-card">
+
+        <form id="contact-form">
+
+          <div class="row g-3">
+
+
+            <div class="col-md-6">
+
+              <label class="form-label small fw-bold">
+                First Name
+              </label>
+
+              <input
+                class="form-control form-control-lg"
+                name="first_name"
+                placeholder="First Name"
+                required>
+
+            </div>
+
+
+            <div class="col-md-6">
+
+              <label class="form-label small fw-bold">
+                Last Name
+              </label>
+
+              <input
+                class="form-control form-control-lg"
+                name="last_name"
+                placeholder="Last Name"
+                required>
+
+            </div>
+
+
+            <div class="col-12">
+
+              <label class="form-label small fw-bold">
+                Address
+              </label>
+
+              <input
+                class="form-control form-control-lg"
+                name="address"
+                placeholder="Address"
+                required>
+
+            </div>
+
+
+            <div class="col-md-6">
+
+              <label class="form-label small fw-bold">
+                Email
+              </label>
+
+              <input
+                class="form-control form-control-lg"
+                type="email"
+                name="email"
+                placeholder="Email"
+                required>
+
+            </div>
+
+
+            <div class="col-md-6">
+
+              <label class="form-label small fw-bold">
+                Phone Number
+              </label>
+
+              <input
+                class="form-control form-control-lg"
+                name="phone_number"
+                placeholder="Phone Number"
+                inputmode="tel"
+                required>
+
+            </div>
+
+
+            <div class="col-12">
+
+              <label class="form-label small fw-bold">
+                Country
+              </label>
+
+              <input
+                class="form-control form-control-lg"
+                name="country"
+                placeholder="Country"
+                required>
+
+            </div>
+
+
+            <div class="col-12">
+
+              <label class="form-label small fw-bold">
+                Message
+              </label>
+
+              <textarea
+                class="form-control"
+                name="message"
+                rows="6"
+                minlength="10"
+                placeholder="Tell us about your project..."
+                required></textarea>
+
+            </div>
+
+
+            <div class="col-12">
+
+              <button
+                id="submit-btn"
+                class="btn btn-primary rounded-pill px-4 py-3"
+                type="submit">
+
+                Send message
+                <i class="bi bi-send"></i>
+
+              </button>
+
+            </div>
+
+          </div>
+
+        </form>
+
+
+        <div
+          id="form-message"
+          role="status">
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+```
+
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+
+  <footer>
+
+```
+<div class="container">
+
+  <div class="row g-5">
+
+
+    <div class="col-lg-5">
+
+      <a
+        class="navbar-brand"
+        href="#home">
+
+        <span class="brand-mark">
+          U
+        </span>
+
+        Ubokobong Digits
+
+      </a>
+
+      <p class="mt-3">
+
+        A place for digital transformations —
+        helping businesses move, modernise and grow.
+
+      </p>
+
+    </div>
+
+
+    <div class="col-6 col-lg-2">
+
+      <h5>
+        Navigate
+      </h5>
+
+      <a href="#home">
+        Home
+      </a>
+
+      <a href="#services">
+        Services
+      </a>
+
+      <a href="#about">
+        About
+      </a>
+
+      <a href="#contact">
+        Contact
+      </a>
+
+    </div>
+
+
+    <div class="col-6 col-lg-2">
+
+      <h5>
+        Services
+      </h5>
+
+      <a href="#services">
+        Cloud Migration
+      </a>
+
+      <a href="#services">
+        ETL Migration
+      </a>
+
+      <a href="#services">
+        Data Platforms
+      </a>
+
+      <a href="#services">
+        Business Improvement
+      </a>
+
+    </div>
+
+
+    <div class="col-6 col-lg-3">
+
+      <h5>
+        Contact
+      </h5>
+
+      <a href="mailto:admin@ubokobong.com">
+        admin@ubokobong.com
+      </a>
+
+      <a href="tel:+2348024130342">
+        +234 802 413 0342
+      </a>
+
+    </div>
+
+  </div>
+
+
+  <div class="footer-bottom">
+
+    <span>
+      &copy; 2026 Ubokobong Digits.
+      All rights reserved.
+    </span>
+
+    <span>
+      Digital transformation services
+    </span>
+
+  </div>
+
+</div>
+```
+
+  </footer>
+
+  <!-- Bootstrap JavaScript -->
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+
+  <!-- =========================
+       SUPABASE
+  ========================== -->
+
+  <script type="module">
+
+    import {
+      createClient
+    }
+    from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm";
+
+
+    const SUPABASE_URL =
+      "https://eijrmhfnuaeurhzeibip.supabase.co";
+
+
+    const SUPABASE_ANON_KEY =
+      "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVpanJtaGZudWFldXJoemVpYmlwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc1NTg2MzAsImV4cCI6MjA5MzEzNDYzMH0.MUb9yJwli4lr85t3864PfoTqEHiGZFS8nypKxzfkjHg";
+
+
+    const supabase =
+      createClient(
+        SUPABASE_URL,
+        SUPABASE_ANON_KEY
+      );
+
+
+    const form =
+      document.getElementById(
+        "contact-form"
+      );
+
+
+    const messageBox =
+      document.getElementById(
+        "form-message"
+      );
+
+
+    const submitButton =
+      document.getElementById(
+        "submit-btn"
+      );
+
+
+    function getValue(name) {
+
+      const field =
+        form.elements[name];
+
+      return field
+        ? field.value.trim()
+        : "";
+
+    }
+
+
+    function showMessage(
+      message,
+      success = false
+    ) {
+
+      messageBox.textContent =
+        message;
+
+      messageBox.className =
+        success
+          ? "success"
+          : "error";
+
+      messageBox.style.display =
+        "block";
+
+    }
+
+
+    form.addEventListener(
+      "submit",
+      async function(event) {
+
+        event.preventDefault();
+
+
+        messageBox.style.display =
+          "none";
+
+
+        if (!navigator.onLine) {
+
+          showMessage(
+            "You are offline. Please check your internet connection."
+          );
+
+          return;
+
+        }
+
+
+        const data = {
+
+          first_name:
+            getValue("first_name"),
+
+          last_name:
+            getValue("last_name"),
+
+          address:
+            getValue("address"),
+
+          email:
+            getValue("email"),
+
+          phone_number:
+            getValue("phone_number"),
+
+          country:
+            getValue("country"),
+
+          message:
+            getValue("message")
+
+        };
+
+
+        if (
+          Object.values(data)
+            .some(
+              value => !value
+            )
+        ) {
+
+          showMessage(
+            "Please complete all fields."
+          );
+
+          return;
+
+        }
+
+
+        if (
+          !/^\S+@\S+\.\S+$/
+            .test(data.email)
+        ) {
+
+          showMessage(
+            "Please enter a valid email address."
+          );
+
+          return;
+
+        }
+
+
+        if (
+          data.message.length < 10
+        ) {
+
+          showMessage(
+            "Message must be at least 10 characters."
+          );
+
+          return;
+
+        }
+
+
+        submitButton.disabled =
+          true;
+
+
+        submitButton.innerHTML =
+          'Sending... <i class="bi bi-arrow-repeat"></i>';
+
+
+        try {
+
+          const {
+            error
+          } =
+            await supabase
+              .from("contacts")
+              .insert([
+                data
+              ]);
+
+
+          if (error) {
+
+            throw error;
+
+          }
+
+
+          form.reset();
+
+
+          showMessage(
+            "Message sent successfully! We will get back to you soon.",
+            true
+          );
+
+
+        }
+        catch (error) {
+
+          console.error(
+            "Supabase error:",
+            error
+          );
+
+
+          showMessage(
+            "Unable to send your message. Please try again or email admin@ubokobong.com."
+          );
+
+        }
+        finally {
+
+          submitButton.disabled =
+            false;
+
+
+          submitButton.innerHTML =
+            'Send message <i class="bi bi-send"></i>';
+
+        }
+
+      }
+
+    );
+
+  </script>
+
+</body>
+</html>
