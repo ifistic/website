@@ -124,7 +124,9 @@
         const data = Object.fromEntries(formData.entries());
 
         // Send data to Node.js backend
-        const response = await fetch("/api/contacts", {
+        const response = await fetch(
+  "https://ifistic-backend-website.onrender.com/api/contacts",
+  {
 
           method: "POST",
 
