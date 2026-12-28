@@ -1,567 +1,98 @@
+```html
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Ubokobong Digits helps businesses in Nigeria, Africa and the UK improve operations through data engineering, cloud migration, ETL pipelines, data platforms and business process automation.">
+  <!-- SEO META DATA -->
+  <title>Ubokobong Digits | Data Engineering, Cloud Migration & Digital Transformation in Nigeria and Africa</title>
 
-  <meta name="keywords" content="Data Engineering Nigeria, Digital Transformation Africa, Cloud Migration Nigeria, ETL Services Africa, Business Automation Nigeria, Data Platforms Africa">
+  <meta name="description" content="Ubokobong Digits provides data engineering, ETL migration, cloud migration, data platforms and digital business improvement services to businesses in Nigeria, across Africa and the UK.">
+
+  <meta name="keywords" content="Ubokobong Digits, Data Engineering Nigeria, Data Engineering Africa, Digital Transformation Nigeria, Digital Transformation Africa, Cloud Migration Nigeria, Cloud Migration Africa, ETL Services Nigeria, ETL Services Africa, Data Platforms Nigeria, Business Automation Africa">
 
   <meta name="robots" content="index, follow">
+  <meta name="author" content="Ubokobong Digits">
+  <meta name="language" content="English">
 
   <link rel="canonical" href="https://ubokobong.com/">
 
-  <meta property="og:title" content="Ubokobong Digits Where We Transform Your Business Digitally">
-  <meta property="og:description" content="Modern digital solutions to transform and grow your business using data to build insight.">
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="Ubokobong Digits | Data Engineering and Digital Transformation">
+  <meta property="og:description" content="Professional data engineering, cloud migration, ETL and digital business improvement services for businesses in Nigeria, Africa and internationally.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ubokobong.com/">
   <meta property="og:image" content="https://ubokobong.com/Office_logo.jpeg">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Ubokobong Digits">
 
+  <!-- TWITTER / X -->
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ubokobong Digits | Data Engineering and Digital Transformation">
+  <meta name="twitter:description" content="Data engineering, cloud migration, ETL migration and digital transformation services in Nigeria, Africa and the UK.">
+  <meta name="twitter:image" content="https://ubokobong.com/Office_logo.jpeg">
 
-  <title>Ubokobong Digits | Transform Your Business Digitally</title>
+  <!-- BUSINESS STRUCTURED DATA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Ubokobong Digits",
+    "url": "https://ubokobong.com/",
+    "logo": "https://ubokobong.com/Office_logo.jpeg",
+    "description": "Data engineering, ETL migration, cloud migration, data platforms and digital business improvement services.",
+    "email": "admin@ubokobong.com",
+    "telephone": "+2348024130342",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6 Ekpo Abasi Lane",
+      "addressLocality": "Calabar",
+      "addressRegion": "Cross River State",
+      "addressCountry": "NG"
+    },
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "Nigeria"
+      },
+      {
+        "@type": "Place",
+        "name": "Africa"
+      },
+      {
+        "@type": "Country",
+        "name": "United Kingdom"
+      }
+    ],
+    "knowsAbout": [
+      "Data Engineering",
+      "ETL Migration",
+      "Cloud Migration",
+      "Data Platforms",
+      "Digital Transformation",
+      "Business Improvement"
+    ]
+  }
+  </script>
 
   <!-- Google Fonts -->
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tangerine:wght@700&display=swap" rel="stylesheet">
 
   <!-- Bootstrap 5 -->
-
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
   <!-- Bootstrap Icons -->
-
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 
-  <style>
+  <!-- KEEP YOUR EXISTING STYLE SECTION BELOW UNCHANGED -->
 
-    :root {
-      --primary: #5b4cf0;
-      --primary-dark: #4638d2;
-      --dark: #15152b;
-      --muted: #6f7185;
-      --line: #e8e8ef;
-      --soft: #f7f7fc;
-      --success: #087443;
-      --danger: #b42318;
-    }
+</head>
+```
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: "Inter", Arial, sans-serif;
-      color: #202033;
-      background: #ffffff;
-    }
-
-    a {
-      text-decoration: none;
-    }
-
-    /* =========================
-       TOP BAR
-    ========================== */
-
-    .topbar {
-      background: var(--dark);
-      color: #ffffff;
-      padding: 9px 0;
-      font-size: 12px;
-    }
-
-    .topbar a {
-      color: #c9c4ff;
-      font-weight: 700;
-    }
-
-    /* =========================
-       NAVIGATION
-    ========================== */
-
-    .navbar {
-      background: #ffffff;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .navbar-brand {
-      color: var(--dark);
-      font-size: 20px;
-      font-weight: 800;
-    }
-
-    .navbar-brand:hover {
-      color: var(--dark);
-    }
-
-    .brand-mark {
-      display: inline-grid;
-      place-items: center;
-      width: 38px;
-      height: 38px;
-      margin-right: 8px;
-      border-radius: 11px;
-      color: #ffffff;
-      background: linear-gradient(135deg, var(--primary), #7b70ff);
-    }
-
-    .nav-link {
-      color: #5d5e70 !important;
-      font-size: 13px;
-      font-weight: 700;
-      margin: 0 7px;
-    }
-
-    .nav-link:hover,
-    .nav-link.active {
-      color: var(--primary) !important;
-    }
-
-    /* =========================
-       BUTTONS
-    ========================== */
-
-    .btn-primary {
-      background: var(--primary);
-      border-color: var(--primary);
-    }
-
-    .btn-primary:hover {
-      background: var(--primary-dark);
-      border-color: var(--primary-dark);
-    }
-
-    /* =========================
-       HERO
-    ========================== */
-
-    .hero {
-      padding: 95px 0;
-      background:
-        radial-gradient(
-          circle at 80% 20%,
-          rgba(91, 76, 240, 0.13),
-          transparent 34%
-        ),
-        linear-gradient(135deg, #fbfaff, #f2f1ff);
-    }
-
-    .eyebrow {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      color: var(--primary);
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 15px;
-    }
-
-    .eyebrow span {
-      width: 25px;
-      height: 2px;
-      background: var(--primary);
-    }
-
-    .tagline {
-      font-family: "Tangerine", cursive;
-      color: #5146c9;
-      font-size: 34px;
-      margin-bottom: 12px;
-    }
-
-    .hero h1 {
-      max-width: 720px;
-      font-size: clamp(42px, 6vw, 72px);
-      line-height: 1.02;
-      letter-spacing: -0.055em;
-      font-weight: 800;
-      margin: 0 0 24px;
-    }
-
-    .hero h1 span {
-      color: var(--primary);
-    }
-
-    .hero-text {
-      max-width: 610px;
-      color: var(--muted);
-      line-height: 1.8;
-      font-size: 17px;
-    }
-
-    .hero-actions {
-      margin-top: 30px;
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    /* =========================
-       HERO PANEL
-    ========================== */
-
-    .hero-panel {
-      background: #ffffff;
-      border: 1px solid #dfddec;
-      border-radius: 25px;
-      padding: 24px;
-      box-shadow: 0 30px 70px rgba(34, 29, 100, 0.14);
-    }
-
-    .hero-panel::before {
-      content: "";
-      display: block;
-      height: 9px;
-      width: 9px;
-      border-radius: 50%;
-      background: #ddd;
-      box-shadow:
-        16px 0 #ddd,
-        32px 0 #ddd;
-      margin-bottom: 25px;
-    }
-
-    .panel-screen {
-      min-height: 310px;
-      border-radius: 17px;
-      background: linear-gradient(135deg, #17172e, #34326a);
-      padding: 28px;
-      color: #ffffff;
-    }
-
-    .panel-screen h3 {
-      font-size: 27px;
-      font-weight: 800;
-      max-width: 280px;
-      margin-bottom: 28px;
-    }
-
-    .panel-stat {
-      display: inline-block;
-      padding: 12px 15px;
-      background: rgba(255,255,255,0.1);
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 12px;
-      margin: 5px;
-    }
-
-    /* =========================
-       STATS
-    ========================== */
-
-    .stats {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .stat strong,
-    .stat span {
-      display: block;
-    }
-
-    .stat strong {
-      font-size: 27px;
-      letter-spacing: -0.04em;
-    }
-
-    .stat span {
-      color: #858696;
-      font-size: 11px;
-      margin-top: 4px;
-    }
-
-    /* =========================
-       SECTIONS
-    ========================== */
-
-    .section {
-      padding: 90px 0;
-    }
-
-    .section-heading {
-      margin-bottom: 45px;
-    }
-
-    .section-heading h2 {
-      font-size: 42px;
-      letter-spacing: -0.045em;
-      font-weight: 800;
-      margin: 0;
-    }
-
-    .section-heading p {
-      max-width: 650px;
-      color: var(--muted);
-      line-height: 1.7;
-      margin-top: 15px;
-    }
-
-    /* =========================
-       SERVICES
-    ========================== */
-
-    .service-card {
-      height: 100%;
-      padding: 30px;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: #ffffff;
-      transition: 0.25s;
-    }
-
-    .service-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 50px rgba(21,20,43,0.10);
-      border-color: #c9c4ff;
-    }
-
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      display: grid;
-      place-items: center;
-      border-radius: 14px;
-      color: var(--primary);
-      background: #f0efff;
-      font-size: 24px;
-      margin-bottom: 22px;
-    }
-
-    .service-card h3 {
-      font-size: 18px;
-      font-weight: 800;
-    }
-
-    .service-card p {
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.7;
-    }
-
-    /* =========================
-       PROCESS
-    ========================== */
-
-    .process {
-      background: var(--soft);
-    }
-
-    .step {
-      padding: 25px;
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      height: 100%;
-    }
-
-    .step-number {
-      color: var(--primary);
-      font-weight: 800;
-      font-size: 12px;
-      letter-spacing: 0.1em;
-    }
-
-    .step h3 {
-      font-size: 17px;
-      font-weight: 800;
-      margin: 12px 0;
-    }
-
-    .step p {
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.7;
-      margin: 0;
-    }
-
-    /* =========================
-       ABOUT
-    ========================== */
-
-    .about-box {
-      border-radius: 25px;
-      background: var(--dark);
-      color: #ffffff;
-      padding: 60px;
-    }
-
-    .about-box h2 {
-      font-size: 43px;
-      letter-spacing: -0.04em;
-      font-weight: 800;
-    }
-
-    .about-box p {
-      color: #aaaabc;
-      line-height: 1.8;
-    }
-
-    /* =========================
-       CONTACT
-    ========================== */
-
-    .contact {
-      background: #faf9ff;
-    }
-
-    .contact-card {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 28px;
-      height: 100%;
-    }
-
-    .contact-item {
-      display: flex;
-      gap: 15px;
-      margin: 20px 0;
-    }
-
-    .contact-item i {
-      color: var(--primary);
-      font-size: 21px;
-    }
-
-    .contact-item strong,
-    .contact-item span {
-      display: block;
-    }
-
-    .contact-item strong {
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    .contact-item span {
-      color: var(--muted);
-      font-size: 13px;
-      margin-top: 3px;
-    }
-
-    #form-message {
-      display: none;
-      margin-top: 15px;
-      padding: 13px;
-      border-radius: 10px;
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    #form-message.success {
-      display: block;
-      background: #e9f8f0;
-      color: var(--success);
-    }
-
-    #form-message.error {
-      display: block;
-      background: #fff0f0;
-      color: var(--danger);
-    }
-
-    .form-control:focus {
-      border-color: #aaa3ff;
-      box-shadow: 0 0 0 0.2rem rgba(91,76,240,0.12);
-    }
-
-    /* =========================
-       FOOTER
-    ========================== */
-
-    footer {
-      background: var(--dark);
-      color: #ffffff;
-      padding: 55px 0 25px;
-    }
-
-    footer .navbar-brand {
-      color: #ffffff;
-    }
-
-    footer p {
-      color: #a3a3b5;
-      font-size: 13px;
-      line-height: 1.7;
-    }
-
-    footer h5 {
-      color: #8f8fa4;
-      font-size: 11px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    footer a {
-      color: #bbbaca;
-      font-size: 12px;
-      display: block;
-      margin: 10px 0;
-    }
-
-    .footer-bottom {
-      border-top: 1px solid #2b2b43;
-      color: #858599;
-      font-size: 11px;
-      display: flex;
-      justify-content: space-between;
-      gap: 10px;
-      padding-top: 20px;
-      margin-top: 35px;
-    }
-
-    /* =========================
-       RESPONSIVE
-    ========================== */
-
-    @media (max-width: 991px) {
-
-      .hero {
-        padding: 65px 0;
-      }
-
-      .hero-panel {
-        margin-top: 20px;
-      }
-
-      .about-box {
-        padding: 40px;
-      }
-
-    }
-
-    @media (max-width: 575px) {
-
-      .section {
-        padding: 65px 0;
-      }
-
-      .section-heading h2,
-      .about-box h2 {
-        font-size: 34px;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-      }
-
-    }
-
-  </style>
 
 </head>
 
